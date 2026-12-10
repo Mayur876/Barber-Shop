@@ -1,0 +1,176 @@
+*{
+    box-sizing:border-box
+}
+
+html{
+    scroll-behavior:smooth
+
+}
+
+body{
+    margin:0;background:#101010;
+    color:#f7f3eb;
+    font-family:Arial,sans-serif
+}
+
+.navbar{
+    height:76px;
+    padding:0 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#080808;
+    border-bottom:1px solid #292929
+}
+
+
+.brand{
+    color:#d8b66a;
+    font-weight:800;
+    font-size:22px;
+    text-decoration:none
+}
+
+.navbar nav{
+    display:flex;
+    gap:26px
+}
+
+.navbar nav a{
+    color:#eee;
+    text-decoration:none
+}
+
+.hero{
+    min-height:480px;
+    padding:110px 10%;
+    background:linear-gradient(110deg,#171717,#28231a);
+}
+
+.eyebrow{
+    color:#d8b66a;
+    letter-spacing:3px;
+    font-size:12px;
+    font-weight:bold
+}
+
+.hero h1{
+    font-size:clamp(42px,7vw,76px);
+    line-height:1.05;
+    margin:18px 0
+}
+
+.hero h1 span{
+    color:#d8b66a
+}
+
+.hero p{
+    color:#c9c5bd;
+    line-height:1.7
+}
+
+.button{
+    display:inline-block;
+    background:#d8b66a;
+    color:#15120b;
+    padding:14px 22px;
+    border:0;
+    border-radius:3px;
+    text-decoration:none;
+    font-weight:bold;
+    cursor:pointer
+}
+
+
+.section{
+    padding:70px 8%;
+    text-align:center
+}
+
+.section h2{
+    font-size:36px;
+    margin:12px 0 32px
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap
+}
+
+.card{
+    background:#1c1c1c;
+    border:1px solid #333;
+    padding:28px;
+    width:250px;
+    text-align:left;
+    border-radius:5px
+}
+
+.card p{
+    color:#aaa;
+    line-height:1.5
+}
+
+.card strong{
+    color:#d8b66a;
+    font-size:20px
+}
+
+.booking{
+    background:#171717
+}
+
+.booking form{
+    max-width:480px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:14px
+
+}
+
+.booking input,.booking select{
+    width:100%;
+    padding:14px;
+    background:#242424;
+    color:#fff;
+    border:1px solid #444;
+    border-radius:3px
+}
+
+.row{
+    display:flex;
+    gap:12px
+}
+
+.message{
+    min-height:20px;
+    color:#d8b66a
+}
+
+footer{
+    text-align:center;
+    padding:24px;
+    background:#080808;
+    color:#aaa
+
+}@media(max-width:600px){
+.navbar{
+    padding:0 5%
+}
+
+.navbar nav{
+    gap:12px
+}
+.hero{
+    padding:80px 7%
+}
+.section{
+    padding:55px 5%
+}
+.row{
+    flex-direction:column
+}}
+
